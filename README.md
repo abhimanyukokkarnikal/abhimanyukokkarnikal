@@ -28,8 +28,8 @@ I am passionate about building secure systems and am actively seeking entry-leve
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [Insert your LinkedIn URL here]
-- **Email:** [Insert your professional email here]
+- **LinkedIn:** www.linkedin.com/in/abhimanyu-kokkarnikal
+- **Email:** abhimanyu.kokkarnikal@proton.me
 
 ---
 *“Security is not a product, but a process.” – Bruce Schneier*
