@@ -14,7 +14,7 @@ I am passionate about building secure systems and am actively seeking entry-leve
 ---
 
 ### 🛠️ Technical Arsenal
-- **Languages:** Python (Basic), [Add any others if applicable]
+- **Languages:** Python (Basic)
 - **Tools & Platforms:** Git, GitHub, Linux CLI
 - **Concepts:** Network Security Fundamentals, Vulnerability Assessment, Secure Coding Logic
 
