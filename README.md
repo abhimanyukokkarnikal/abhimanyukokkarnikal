@@ -24,6 +24,7 @@ I am passionate about building secure systems and am actively seeking entry-leve
 *This section will be updated as I complete projects and certifications.*
 - Currently pursuing: 6-Month Cybersecurity Diploma
 - Active on: TryHackMe, HackTheBox, BTLO
+- [IAM Password Analyzer](https://github.com/abhimanyukokkarnikal/iam-password-analyzer)   
 
 ---
 
